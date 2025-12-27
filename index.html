@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLU ON THE HUDSON | Waterfront Fine Dining | Weehawken, NJ</title>
+    <meta name="description" content="Award-winning fine dining with breathtaking views of the Manhattan skyline. Premium steaks, fresh sushi, and world-class hospitality on the Hudson River waterfront.">
+    
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+    
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="preloader-blu">BLU</span>
+                <span class="preloader-on">on the</span>
+                <span class="preloader-hudson">HUDSON</span>
+            </div>
+            <div class="preloader-tagline">Weehawken Waterfront</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress" id="preloader-progress"></div>
+            </div>
+            <div class="preloader-percent" id="preloader-percent">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-logo">
+            <a href="#hero" class="magnetic-btn" data-strength="0.3">
+                <span class="logo-blu">BLU</span>
+                <span class="logo-hudson">HUDSON</span>
+            </a>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-item has-dropdown">
+                <a href="#menu" class="nav-link magnetic-btn" data-strength="0.2">Menu</a>
+                <div class="nav-dropdown">
+                    <a href="#menu-steaks">Steaks</a>
+                    <a href="#menu-sushi">Sushi Bar</a>
+                    <a href="#menu-seafood">Seafood</a>
+                    <a href="#menu-pasta">Pasta</a>
+                </div>
+            </div>
+            <div class="nav-item has-dropdown">
+                <a href="#takeout" class="nav-link magnetic-btn" data-strength="0.2">Takeout</a>
+            </div>
+            <div class="nav-item">
+                <a href="#reservations" class="nav-link magnetic-btn" data-strength="0.2">Reservations</a>
+            </div>
+            <div class="nav-item">
+                <a href="#calendar" class="nav-link magnetic-btn" data-strength="0.2">Calendar</a>
+            </div>
+            <div class="nav-item">
+                <a href="#press" class="nav-link magnetic-btn" data-strength="0.2">Press</a>
+            </div>
+            <div class="nav-item">
+                <a href="#giftcards" class="nav-link magnetic-btn" data-strength="0.2">Gift Cards</a>
+            </div>
+            <div class="nav-item">
+                <a href="#parking" class="nav-link magnetic-btn" data-strength="0.2">Parking</a>
+            </div>
+            <div class="nav-item">
+                <a href="#contact" class="nav-link magnetic-btn" data-strength="0.2">Contact</a>
+            </div>
+        </div>
+        
+        <div class="nav-cta">
+            <a href="https://www.opentable.com/r/blu-on-the-hudson-weehawken" target="_blank" class="nav-button magnetic-btn" data-strength="0.4">
+                <span>Reserve Now</span>
+                <div class="btn-bg"></div>
+            </a>
+        </div>
+        
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="#menu" class="mobile-link">Menu</a>
+            <a href="#takeout" class="mobile-link">Takeout</a>
+            <a href="#reservations" class="mobile-link">Reservations</a>
+            <a href="#calendar" class="mobile-link">Calendar</a>
+            <a href="#press" class="mobile-link">Press</a>
+            <a href="#giftcards" class="mobile-link">Gift Cards</a>
+            <a href="#parking" class="mobile-link">Parking</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="https://www.opentable.com/r/blu-on-the-hudson-weehawken" target="_blank" class="mobile-cta">Reserve Now</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-canvas-container" id="hero-canvas"></div>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="hero-tagline">
+                <span class="reveal-text">WEEHAWKEN WATERFRONT • EST. 2022</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">
+                    <span class="reveal-text" data-delay="0.1">BLU</span>
+                </span>
+                <span class="title-small">
+                    <span class="reveal-text" data-delay="0.2">on the</span>
+                </span>
+                <span class="title-line">
+                    <span class="reveal-text" data-delay="0.3">HUDSON</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="reveal-text" data-delay="0.5">Elevated by Refinement. Driven by Excellence. Defined by Hospitality.</span>
+            </p>
+            <div class="hero-ctas">
+                <a href="https://www.opentable.com/r/blu-on-the-hudson-weehawken" target="_blank" class="hero-btn primary magnetic-btn" data-strength="0.3">
+                    <span>Make a Reservation</span>
+                </a>
+                <a href="#menu" class="hero-btn secondary magnetic-btn" data-strength="0.3">
+                    <span>Explore Menu</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span class="scroll-text">Scroll to Explore</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+        
+        <div class="hero-floating floating-element" data-speed="0.05">
+            <span class="floating-text">Manhattan Skyline Views</span>
+        </div>
+        <div class="hero-floating hero-floating-2 floating-element" data-speed="-0.03">
+            <span class="floating-text">Award-Winning Cuisine</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-bg parallax-bg" data-speed="0.1"></div>
+        
+        <div class="about-content">
+            <div class="about-label">
+                <span class="label-line"></span>
+                <span class="label-text">Our Story</span>
+            </div>
+            
+            <div class="about-text-container">
+                <h2 class="about-title split-text">
+                    Where land and sea come together—not just as a view, 
+                    but on the plate. <span class="italic">A sanctuary</span> 
+                    outside of your everyday life.
+                </h2>
+            </div>
+            
+            <div class="about-details">
+                <div class="about-stat">
+                    <span class="stat-number" data-count="30">0</span><span class="stat-suffix">K</span>
+                    <span class="stat-label">Square Feet</span>
+                </div>
+                <div class="about-stat">
+                    <span class="stat-number" data-count="16">0</span><span class="stat-suffix">K</span>
+                    <span class="stat-label">Event Space</span>
+                </div>
+                <div class="about-stat">
+                    <span class="stat-number" data-count="47">0</span><span class="stat-suffix">K</span>
+                    <span class="stat-label">Instagram Family</span>
+                </div>
+            </div>
+            
+            <p class="about-description">
+                Blu on the Hudson offers breathtaking views of the New York City skyline and the Hudson River. 
+                Our cuisine is inspired by contemporary American flavors executed with classic cooking techniques. 
+                From our award-winning culinary team to our commitment to world-class service, 
+                Blu has quickly become the pinnacle of hospitality in New York and New Jersey.
+            </p>
+        </div>
+        
+        <div class="about-image-container">
+            <div class="about-image parallax-element" data-speed="0.15">
+                <div class="image-placeholder" data-text="Dining Room"></div>
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="menu-header">
+            <span class="section-label">The Menu</span>
+            <h2 class="menu-title">Culinary Excellence</h2>
+            <p class="menu-intro">Where seafood meets steak, and tradition meets innovation</p>
+        </div>
+        
+        <!-- Menu Categories -->
+        <div class="menu-categories">
+            <button class="menu-cat-btn active" data-category="steaks">Steaks</button>
+            <button class="menu-cat-btn" data-category="sushi">Sushi Bar</button>
+            <button class="menu-cat-btn" data-category="seafood">Seafood & Raw</button>
+            <button class="menu-cat-btn" data-category="pasta">Pasta</button>
+            <button class="menu-cat-btn" data-category="sides">Sides</button>
+            <button class="menu-cat-btn" data-category="desserts">Desserts</button>
+        </div>
+        
+        <!-- Steaks Menu -->
+        <div class="menu-showcase menu-category active" id="menu-steaks" data-category="steaks">
+            <div class="menu-section-header">
+                <h3>Prime Cuts & Wagyu</h3>
+                <p>Midwest Prime Steaks, Australian Wagyu from Westholme, Japanese A5 from Kagawa Prefecture</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-item" data-index="1">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder steak-image" data-text="Wagyu Skirt"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Exclusive</span>
+                        <h3 class="menu-item-title">Wagyu Skirt Steak</h3>
+                        <p class="menu-item-desc">8oz Australian Wagyu from Westholme. Only available at Blu on the Hudson.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-weight">8 oz</span>
+                            <span class="menu-item-price">$43</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-index="2">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder steak-image" data-text="Filet"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Filet Mignon</h3>
+                        <p class="menu-item-desc">Center-cut tenderloin, butter-soft texture, cooked to desired temperature.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-weight">8 oz</span>
+                            <span class="menu-item-price">$50</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-index="3">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder steak-image" data-text="Delmonico"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Signature</span>
+                        <h3 class="menu-item-title">Prime Delmonico</h3>
+                        <p class="menu-item-desc">16oz bone-in ribeye with bone marrow torched tableside. Our most requested cut.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-weight">16 oz</span>
+                            <span class="menu-item-price">$69</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-index="4">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder steak-image" data-text="Tomahawk"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">For Two</span>
+                        <h3 class="menu-item-title">Wagyu Tomahawk</h3>
+                        <p class="menu-item-desc">40oz showstopper. Long-bone ribeye, theatrical presentation. Perfect for sharing.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-weight">40 oz</span>
+                            <span class="menu-item-price">MP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-index="5">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder steak-image" data-text="Porterhouse"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">For Two</span>
+                        <h3 class="menu-item-title">Prime Porterhouse</h3>
+                        <p class="menu-item-desc">32oz of prime beef. The best of both worlds—filet and strip in one magnificent cut.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-weight">32 oz</span>
+                            <span class="menu-item-price">MP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-index="6">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder steak-image" data-text="A5 Wagyu"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Premium</span>
+                        <h3 class="menu-item-title">Japanese A5 Wagyu</h3>
+                        <p class="menu-item-desc">From Kagawa Prefecture. The pinnacle of beef. Melt-in-your-mouth perfection.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-weight">6 oz</span>
+                            <span class="menu-item-price">MP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sushi Menu -->
+        <div class="menu-showcase menu-category" id="menu-sushi" data-category="sushi">
+            <div class="menu-section-header">
+                <h3>Blu Sushi Bar</h3>
+                <p>Izakaya-inspired cuisine crafted by Chef JC in collaboration with K Dong</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder sushi-image" data-text="Blu Roll"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Signature</span>
+                        <h3 class="menu-item-title">The Blu Roll</h3>
+                        <p class="menu-item-desc">Our namesake roll. Fresh fish, unique flavors, beautiful presentation.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$24</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder sushi-image" data-text="Lincoln Harbor"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Fan Favorite</span>
+                        <h3 class="menu-item-title">Lincoln Harbor Roll</h3>
+                        <p class="menu-item-desc">A tribute to our waterfront home. Premium fish, expertly crafted.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$26</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder sushi-image" data-text="Weehawken"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Weehawken Roll</h3>
+                        <p class="menu-item-desc">Local inspiration, global flavors. Fresh and delicious.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$22</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder sushi-image" data-text="Crispy Rice"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Popular</span>
+                        <h3 class="menu-item-title">Tuna Crispy Rice</h3>
+                        <p class="menu-item-desc">Spicy tuna on crispy rice cakes. Addictively delicious.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$22</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder sushi-image" data-text="Naruto"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Truffle Rainbow Naruto</h3>
+                        <p class="menu-item-desc">Cucumber-wrapped rainbow roll with truffle essence.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$28</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder sushi-image" data-text="Nori Tacos"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Nori Tacos</h3>
+                        <p class="menu-item-desc">Crispy nori shells with fresh sashimi. A playful take on tradition.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Seafood Menu -->
+        <div class="menu-showcase menu-category" id="menu-seafood" data-category="seafood">
+            <div class="menu-section-header">
+                <h3>Seafood & Raw Bar</h3>
+                <p>The finest seafood, sourced daily</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder seafood-image" data-text="Seafood Tower"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Showpiece</span>
+                        <h3 class="menu-item-title">Grand Seafood Tower</h3>
+                        <p class="menu-item-desc">Oysters, shrimp, lobster, crab, and more. A stunning presentation for sharing.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">MP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder seafood-image" data-text="Branzino"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Whole Fish</span>
+                        <h3 class="menu-item-title">Branzino</h3>
+                        <p class="menu-item-desc">Mediterranean sea bass, prepared whole. Light, flaky, and elegant.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$52</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder seafood-image" data-text="Lobster"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Lobster Fra Diavolo</h3>
+                        <p class="menu-item-desc">Whole Maine lobster in spicy tomato sauce with house-made pasta.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$65</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder seafood-image" data-text="Oysters"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">East Coast Oysters</h3>
+                        <p class="menu-item-desc">Dressed with pickled jicama, salmon roe, and Meyer lemon.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$21 / half dozen</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder seafood-image" data-text="Hamachi"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Hamachi Crudo</h3>
+                        <p class="menu-item-desc">Yellowtail with citrus, chili, and microgreens. Light and refreshing.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$24</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder seafood-image" data-text="Caviar"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Haute</span>
+                        <h3 class="menu-item-title">Haute Caviar</h3>
+                        <p class="menu-item-desc">1oz of premium caviar with crispy potatoes, brioche, and quail deviled eggs.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">MP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pasta Menu -->
+        <div class="menu-showcase menu-category" id="menu-pasta" data-category="pasta">
+            <div class="menu-section-header">
+                <h3>House-Made Pasta</h3>
+                <p>Fresh pasta made daily in our kitchen</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder pasta-image" data-text="Bolognese"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Signature</span>
+                        <h3 class="menu-item-title">Wagyu Bolognese</h3>
+                        <p class="menu-item-desc">Wagyu and prime blend, house-made rigatoni, topped with ricotta and basil.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$32</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder pasta-image" data-text="Vodka"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Rigatoni Vodka</h3>
+                        <p class="menu-item-desc">House-made rigatoni with spicy vodka sauce and parmesan.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$26</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder pasta-image" data-text="Gnocchi"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Popular</span>
+                        <h3 class="menu-item-title">Ricotta Gnocchi</h3>
+                        <p class="menu-item-desc">Classic ricotta gnocchi in wagyu-prime blend with pecorino and chili flakes.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$28</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder pasta-image" data-text="Cacio"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Truffle Cacio e Pepe</h3>
+                        <p class="menu-item-desc">The Roman classic elevated with black truffle. Simple perfection.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$28</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sides Menu -->
+        <div class="menu-showcase menu-category" id="menu-sides" data-category="sides">
+            <div class="menu-section-header">
+                <h3>Sides</h3>
+                <p>Perfect accompaniments to your meal</p>
+            </div>
+            
+            <div class="menu-grid sides-grid">
+                <div class="menu-item side-item">
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Whipped Potatoes</h3>
+                        <p class="menu-item-desc">Topped with parmesan crumble and chives.</p>
+                        <span class="menu-item-price">$13</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item side-item">
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Truffle Creamed Spinach</h3>
+                        <p class="menu-item-desc">Classic steakhouse side with a truffle twist.</p>
+                        <span class="menu-item-price">$13</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item side-item">
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Crispy Cauliflower</h3>
+                        <p class="menu-item-desc">With spicy avocado aioli.</p>
+                        <span class="menu-item-price">$13</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item side-item">
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Truffle Fries</h3>
+                        <p class="menu-item-desc">Hand-cut, pecorino, truffle oil, truffle crème fraîche.</p>
+                        <span class="menu-item-price">$13</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item side-item">
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Creamy Polenta</h3>
+                        <p class="menu-item-desc">Smooth and buttery. Perfect with steaks.</p>
+                        <span class="menu-item-price">$13</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item side-item">
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Charred Broccoli</h3>
+                        <p class="menu-item-desc">Fire-kissed with garlic and lemon.</p>
+                        <span class="menu-item-price">$13</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Desserts Menu -->
+        <div class="menu-showcase menu-category" id="menu-desserts" data-category="desserts">
+            <div class="menu-section-header">
+                <h3>Desserts</h3>
+                <p>Sweet finales by Pastry Chef Erika Martinez</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder dessert-image" data-text="Tiramisu"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Signature</span>
+                        <h3 class="menu-item-title">Classic Tiramisu</h3>
+                        <p class="menu-item-desc">With a semi-liquid top poured tableside. Creamy, dreamy perfection.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$16</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder dessert-image" data-text="S'mores"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Flourless Chocolate S'mores</h3>
+                        <p class="menu-item-desc">Gluten-free graham cracker with chocolate mousse and toasted marshmallow.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$16</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder dessert-image" data-text="Carrot Cake"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <span class="menu-item-tag">Popular</span>
+                        <h3 class="menu-item-title">Carrot Cake</h3>
+                        <p class="menu-item-desc">Moist, spiced, with cream cheese frosting. A guest favorite.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$14</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder dessert-image" data-text="Profiteroles"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Apple Pie Profiteroles</h3>
+                        <p class="menu-item-desc">Gala apple with almond crackling, Greek yogurt, and bourbon caramel.</p>
+                        <div class="menu-item-details">
+                            <span class="menu-item-price">$15</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="menu-cta">
+            <a href="#" class="view-menu-btn magnetic-btn" data-strength="0.3">
+                <span>Download Full Menu</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="experience-canvas-container" id="experience-canvas"></div>
+        
+        <div class="experience-content">
+            <div class="experience-header">
+                <span class="section-label">The Experience</span>
+                <h2 class="experience-title">
+                    <span class="title-line">More than dining—</span>
+                    <span class="title-line"><span class="italic">a destination.</span></span>
+                </h2>
+            </div>
+            
+            <div class="experience-features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="4" y="8" width="40" height="32" rx="2" stroke="currentColor" stroke-width="1"/>
+                            <path d="M4 16H44" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="24" cy="28" r="6" stroke="currentColor" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-title">Skyline Views</h4>
+                    <p class="feature-desc">Floor-to-ceiling windows frame the Manhattan skyline. Watch the sunset paint the city gold.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L28 16H40L30 24L34 36L24 28L14 36L18 24L8 16H20L24 4Z" stroke="currentColor" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-title">Private Events</h4>
+                    <p class="feature-desc">16,000 sq ft of private event space with rooftop balconies overlooking the Hudson.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1"/>
+                            <path d="M24 14V24L32 28" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h4 class="feature-title">Live Entertainment</h4>
+                    <p class="feature-desc">DJ on weekends, intimate ambiance weekdays. The perfect vibe for any occasion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section class="reservations" id="reservations">
+        <div class="reservations-content">
+            <div class="reservations-left">
+                <span class="section-label">Reservations</span>
+                <h2 class="reservations-title">
+                    <span class="title-line">Secure Your</span>
+                    <span class="title-line"><span class="italic">Table</span></span>
+                </h2>
+                <p class="reservations-desc">
+                    Join us for an unforgettable evening on the waterfront. 
+                    Reservations recommended, especially for weekends and special occasions.
+                </p>
+                <div class="reservations-buttons">
+                    <a href="https://www.opentable.com/r/blu-on-the-hudson-weehawken" target="_blank" class="reserve-btn primary magnetic-btn" data-strength="0.3">
+                        <span>Book on OpenTable</span>
+                    </a>
+                    <a href="tel:+12016361200" class="reserve-btn secondary magnetic-btn" data-strength="0.3">
+                        <span>Call (201) 636-1200</span>
+                    </a>
+                </div>
+            </div>
+            <div class="reservations-right">
+                <div class="hours-card">
+                    <h4>Hours of Operation</h4>
+                    <div class="hours-list">
+                        <div class="hours-row">
+                            <span class="day">Monday – Thursday</span>
+                            <span class="time">4:00 PM – 11:00 PM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">Friday</span>
+                            <span class="time">12:00 PM – 1:00 AM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">Saturday</span>
+                            <span class="time">11:30 AM – 1:00 AM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">Sunday</span>
+                            <span class="time">11:30 AM – 10:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="hours-note">
+                        <p>Brunch: Fri–Sun</p>
+                        <p>Happy Hour: Mon–Fri 4–6 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Takeout Section -->
+    <section class="takeout" id="takeout">
+        <div class="takeout-content">
+            <span class="section-label">Takeout & Delivery</span>
+            <h2 class="takeout-title">Blu at Home</h2>
+            <p class="takeout-desc">Enjoy our award-winning cuisine from the comfort of your home.</p>
+            <div class="takeout-options">
+                <a href="#" class="takeout-btn magnetic-btn" data-strength="0.3">
+                    <span>Order Direct</span>
+                </a>
+                <a href="#" class="takeout-btn magnetic-btn" data-strength="0.3">
+                    <span>DoorDash</span>
+                </a>
+                <a href="#" class="takeout-btn magnetic-btn" data-strength="0.3">
+                    <span>Uber Eats</span>
+                </a>
+                <a href="#" class="takeout-btn magnetic-btn" data-strength="0.3">
+                    <span>Grubhub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section class="calendar" id="calendar">
+        <div class="calendar-content">
+            <span class="section-label">Events</span>
+            <h2 class="calendar-title">What's Happening</h2>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="event-day">FRI</span>
+                        <span class="event-num">& SAT</span>
+                    </div>
+                    <div class="event-info">
+                        <h4>Live DJ</h4>
+                        <p>Weekend vibes with our resident DJ spinning into the night.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="event-day">SUN</span>
+                    </div>
+                    <div class="event-info">
+                        <h4>Brunch</h4>
+                        <p>Bottomless mimosas and brunch favorites with skyline views.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="event-day">MON</span>
+                        <span class="event-num">–FRI</span>
+                    </div>
+                    <div class="event-info">
+                        <h4>Happy Hour</h4>
+                        <p>4–6 PM. Craft cocktails and select appetizers at special prices.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="calendar-note">For private events and large party inquiries, please contact us directly.</p>
+        </div>
+    </section>
+
+    <!-- Press Section -->
+    <section class="press" id="press">
+        <div class="press-content">
+            <span class="section-label">In the Press</span>
+            <h2 class="press-title">Recognition</h2>
+            <div class="press-logos">
+                <div class="press-item">
+                    <span class="press-name">OpenTable</span>
+                    <span class="press-quote">"One of NJ's Most Booked Restaurants"</span>
+                </div>
+                <div class="press-item">
+                    <span class="press-name">Wine Spectator</span>
+                    <span class="press-quote">Award-Winning Wine List</span>
+                </div>
+                <div class="press-item">
+                    <span class="press-name">Food & Beverage</span>
+                    <span class="press-quote">"World-Class Steak Program"</span>
+                </div>
+            </div>
+            <div class="press-quote-large">
+                <blockquote>
+                    "Blu on the Hudson has quickly become the pinnacle of hospitality 
+                    in New York and New Jersey."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Cards Section -->
+    <section class="giftcards" id="giftcards">
+        <div class="giftcards-content">
+            <div class="giftcards-left">
+                <span class="section-label">Gift Cards</span>
+                <h2 class="giftcards-title">
+                    <span class="title-line">Give the Gift of</span>
+                    <span class="title-line"><span class="italic">Blu</span></span>
+                </h2>
+                <p class="giftcards-desc">
+                    The perfect present for any occasion. Gift cards available in any denomination.
+                </p>
+                <a href="#" class="giftcard-btn magnetic-btn" data-strength="0.3">
+                    <span>Purchase Gift Card</span>
+                </a>
+            </div>
+            <div class="giftcards-right">
+                <div class="giftcard-visual">
+                    <div class="giftcard-mock">
+                        <span class="gc-logo">BLU</span>
+                        <span class="gc-text">on the Hudson</span>
+                        <span class="gc-tagline">Gift Card</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parking Section -->
+    <section class="parking" id="parking">
+        <div class="parking-content">
+            <span class="section-label">Parking</span>
+            <h2 class="parking-title">Getting Here</h2>
+            <div class="parking-options">
+                <div class="parking-card">
+                    <div class="parking-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="16" width="32" height="20" rx="2" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="16" cy="36" r="4" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="32" cy="36" r="4" stroke="currentColor" stroke-width="1"/>
+                            <path d="M12 16V12C12 10 14 8 18 8H30C34 8 36 10 36 12V16" stroke="currentColor" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h4>Valet Parking</h4>
+                    <p>Complimentary valet available during dinner service.</p>
+                </div>
+                <div class="parking-card">
+                    <div class="parking-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="8" width="32" height="32" rx="2" stroke="currentColor" stroke-width="1"/>
+                            <path d="M18 20H30V28C30 30 28 32 24 32C20 32 18 30 18 28V20Z" stroke="currentColor" stroke-width="1"/>
+                            <path d="M18 20V16" stroke="currentColor" stroke-width="1"/>
+                            <path d="M30 20V16" stroke="currentColor" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h4>Parking Garage</h4>
+                    <p>Lincoln Harbor Garage located steps from the restaurant.</p>
+                </div>
+                <div class="parking-card">
+                    <div class="parking-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 36L24 8L40 36H8Z" stroke="currentColor" stroke-width="1"/>
+                            <path d="M24 28V20" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="24" cy="32" r="1" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h4>NY Waterway Ferry</h4>
+                    <p>Ferry terminal at Lincoln Harbor. Direct from Manhattan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <div class="contact-left">
+                <span class="section-label">Contact</span>
+                <h2 class="contact-title">
+                    <span class="title-line">Get in</span>
+                    <span class="title-line"><span class="italic">Touch</span></span>
+                </h2>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">Address</span>
+                        <span class="contact-value">
+                            1200 Harbor Blvd<br>
+                            Weehawken, NJ 07086
+                        </span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Phone</span>
+                        <a href="tel:+12016361200" class="contact-value">(201) 636-1200</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:info@bluonthehudson.com" class="contact-value">info@bluonthehudson.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Social</span>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/bluonthehudson/" target="_blank" class="social-link magnetic-btn" data-strength="0.2">Instagram</a>
+                            <a href="#" class="social-link magnetic-btn" data-strength="0.2">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-right">
+                <div class="contact-map">
+                    <div class="map-placeholder" data-text="Map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.5!2d-74.0194!3d40.7614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259d!2sBlu%20on%20the%20Hudson!5e0!3m2!1sen!2sus!4v1"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-blu">BLU</span>
+                    <span class="logo-on">on the</span>
+                    <span class="logo-hudson">HUDSON</span>
+                </div>
+                <p class="footer-tagline">Elevated by Refinement. Driven by Excellence. Defined by Hospitality.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <a href="#menu">Menu</a>
+                    <a href="#reservations">Reservations</a>
+                    <a href="#takeout">Takeout</a>
+                    <a href="#calendar">Events</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Info</h4>
+                    <a href="#press">Press</a>
+                    <a href="#giftcards">Gift Cards</a>
+                    <a href="#parking">Parking</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="https://www.instagram.com/bluonthehudson/" target="_blank">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <span>© 2024 Blu on the Hudson. All Rights Reserved.</span>
+            <span class="footer-address">1200 Harbor Blvd, Weehawken, NJ 07086</span>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    
+    <script src="js/cursor.js"></script>
+    <script src="js/three-scene.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
